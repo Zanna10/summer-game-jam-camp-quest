@@ -1,5 +1,6 @@
 {
     "name": "Summer Game Jam: Camp Quest!",
+    "version": "0.0.1",
     "description": "",
     "dependencies": {
         "device": "*"
